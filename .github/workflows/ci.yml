@@ -1,0 +1,73 @@
+name: CI
+
+on:
+  push:
+    branches: [main, 'claude/**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  analyze:
+    name: Script Analyzer
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run PSScriptAnalyzer
+        shell: pwsh
+        run: |
+          if (-not (Get-Module -ListAvailable PSScriptAnalyzer)) { Install-Module PSScriptAnalyzer -Force -Scope CurrentUser }
+          $results = 'RecycleBinThemes.ps1', 'RecycleBinThemesGUI.ps1', 'tools' |
+            ForEach-Object { Invoke-ScriptAnalyzer -Path $_ -Recurse -Settings ./PSScriptAnalyzerSettings.psd1 }
+          $results | Format-Table RuleName, Severity, ScriptName, Line, Message -AutoSize -Wrap
+          if ($results) { exit 1 }
+
+  test:
+    name: Tests (${{ matrix.name }})
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Windows PowerShell 5.1
+            exe: powershell
+          - name: PowerShell 7
+            exe: pwsh
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run Pester
+        shell: pwsh
+        run: ${{ matrix.exe }} -NoProfile -STA -ExecutionPolicy Bypass -File tools/Invoke-Tests.ps1 -ResultFile test-results.xml
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results-${{ matrix.exe }}
+          path: test-results.xml
+
+  package:
+    name: Portable ZIP
+    runs-on: windows-latest
+    needs: [analyze, test]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build release files
+        shell: pwsh
+        run: ./tools/Build-Release.ps1
+      - name: Smoke test the portable ZIP
+        shell: pwsh
+        run: |
+          $zip = Get-ChildItem dist/*-portable.zip | Select-Object -First 1
+          Expand-Archive $zip.FullName -DestinationPath "$env:RUNNER_TEMP/portable"
+          $env:RBT_DATA_ROOT = "$env:RUNNER_TEMP/rbt-data"
+          $out = powershell -NoProfile -ExecutionPolicy Bypass -File "$env:RUNNER_TEMP/portable/RecycleBinThemes.ps1" -List -Json -Offline
+          if ($LASTEXITCODE -ne 0) { throw "Exit code $LASTEXITCODE" }
+          $themes = $out | ConvertFrom-Json
+          "Portable ZIP lists $(@($themes).Count) themes offline."
+          if (@($themes).Count -lt 11) { throw 'Expected at least 11 themes.' }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-candidate
+          path: dist/

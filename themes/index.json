@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "id": "bulbasaul",
+      "name": "Bulbasaur",
+      "author": "Unknown",
+      "addedBy": "TechnoLuc",
+      "notes": "Original artist not recorded. Fan art of a Pokémon. The folder keeps its historical name \"bulbasaul\" for compatibility.",
+      "empty": {
+        "file": "bulbasaul-empty.ico",
+        "sha256": "02e261cadddd38fc5d3f952974f45dc0c6749041007a40615d52cf8492e8bf39",
+        "bytes": 168111,
+        "sizes": [
+          16,
+          32,
+          48,
+          64,
+          128,
+          256
+        ]
+      },
+      "full": {
+        "file": "bulbasaul-full.ico",
+        "sha256": "1c9eb5e9fe8d1fd6b45f495dbb5da3ec500e226a902169adab38c7d5c27aaecd",
+        "bytes": 171985,
+        "sizes": [
+          16,
+          32,
+          48,
+          64,
+          128,
+          256
+        ]
+      },
+      "preview": "preview.gif"
+    },
+    {
+      "id": "dachshund",
+      "name": "Dachshund",
+      "author": "TechnoLuc",
+      "addedBy": "TechnoLuc",
+      "empty": {
+        "file": "dachshund-empty.ico",
+        "sha256": "36dc88f67e0b6a2292e4a3e7e5de7da9a4f34ee95eb09002bbfba6711f37830a",
+        "bytes": 68448,
+        "sizes": [
+          16,
+          24,
+          32,
+          48,
+          256
+        ]
+      },
+      "full": {
+        "file": "dachshund-full.ico",
+        "sha256": "3765f0e3fb0a7f339245b5bee210625d0d9e7e34a2f036f7b93a3fcd7e8f50b7",
+        "bytes": 79444,
+        "sizes": [
+          16,
+          24,
+          32,
+          48,
+          256
+        ]
+      },
+      "preview": "preview.gif"
+    },
+    {
+      "id": "french-fries",
+      "name": "French Fries",
+      "author": "TechnoLuc",
+      "addedBy": "TechnoLuc (upstream PR #17)",
+      "source": "https://github.com/sdushantha/recycle-bin-themes/pull/17",
+      "empty": {
+        "file": "french-fries-empty.ico",
+        "sha256": "d9fc2de316326e2924010822557c5e3784010d21f8325e71b6a5c632a1668d43",
+        "bytes": 153356,
+        "sizes": [
+          16,
+          32,
+          40,
+          48,
+          64,
+          128,
+          256
+        ]
+      },
+      "full": {
+        "file": "french-fries-full.ico",
+        "sha256": "5992254913c87128895b0bc9fbb39931b91f48b0ad2c5889a7428ed83234cfdf",
+        "bytes": 174096,
+        "sizes": [
+          16,
+          32,
+          40,
+          48,
+          64,
+          128,
+          256
+        ]
+      },
+      "preview": "preview.gif"
+    },
+    {
+      "id": "garbage-bin",
+      "name": "Garbage Bin",
+      "author": "MrJohnDowe",
+      "addedBy": "MrJohnDowe (branch patch-1)",
+      "notes": "garbage-bin-closed.ico is an extra variant that the app does not use.",
+      "empty": {
+        "file": "garbage-bin-empty.ico",
+        "sha256": "4d5762750183f80cbebf78a3a9f079ab6a709ab2891e6b4acd50bcdfbb549bfd",
+        "bytes": 53126,
+        "sizes": [
+          16,
+          24,
+          32,
+          48,
+          256
+        ]
+      },
+      "full": {
+        "file": "garbage-bin-full.ico",
+        "sha256": "40d8601d3f29de411360abfcd1ec1d51bbdb5a8eae3230b688348cfdf5820774",
+        "bytes": 61374,
+        "sizes": [
+          16,
+          24,
+          32,
+          48,
+          256
+        ]
+      },
+      "preview": "preview.gif"
+    },
+    {
+      "id": "kanna",
+      "name": "Kanna",
+      "author": "u/ThatHypedPerson",
+      "addedBy": "ThatHypedPerson (upstream PR #5)",
+      "source": "https://github.com/sdushantha/recycle-bin-themes/pull/5",
+      "notes": "Fan art of an anime character.",
+      "empty": {
+        "file": "kanna-empty.ico",
+        "sha256": "71fd77e9828536a267342a1b0c4e16165d1a9b6ba9973931c2a102566b3a8d67",
+        "bytes": 96642,
+        "sizes": [
+          256
+        ]
+      },
+      "full": {
+        "file": "kanna-full.ico",
+        "sha256": "39b86c437abf2a8adf3e69053e27113430581bcf259e0b753e30b6a3cb412ea5",
+        "bytes": 105923,
+        "sizes": [
+          256
+        ]
+      },
+      "preview": "preview.gif"
+    },
+    {
+      "id": "kirby",
+      "name": "Kirby",
+      "author": "Bradley Andrew Marques",
+      "addedBy": "Bradley Marques (upstream PR #3)",
+      "source": "https://github.com/sdushantha/recycle-bin-themes/pull/3",
+      "notes": "Fan art of a Nintendo character.",
+      "empty": {
+        "file": "kirby-empty.ico",
+        "sha256": "275eda7cd86f7cd33a1714d01641b264d4225f53252b3b27e654fec70fd0e71a",
+        "bytes": 51960,
+        "sizes": [
+          16,
+          24,
+          32,
+          48,
+          256
+        ]
+      },
+      "full": {
+        "file": "kirby-full.ico",
+        "sha256": "750a3e0b20d28702cdcb0b28a16dddf90931a0c98c90a87b2431b0f4976b6bb0",
+        "bytes": 50755,
+        "sizes": [
+          16,
+          24,
+          32,
+          48,
+          256
+        ]
+      },
+      "preview": "preview.gif"
+    },
+    {
+      "id": "minecraft-chest",
+      "name": "Minecraft Chest",
+      "author": "Siddharth Dushantha",
+      "addedBy": "Siddharth Dushantha (upstream PR #19)",
+      "source": "https://github.com/sdushantha/recycle-bin-themes/pull/19",
+      "notes": "Fan art based on a Minecraft item.",
+      "empty": {
+        "file": "minecraft-chest-empty.ico",
+        "sha256": "f3d126aa45ce48eab040d0b49d85e2b854ff8a423a5d6e58d5a8e3e0c5ce583f",
+        "bytes": 125122,
+        "sizes": [
+          16,
+          32,
+          48,
+          64,
+          128,
+          256
+        ]
+      },
+      "full": {
+        "file": "minecraft-chest-full.ico",
+        "sha256": "1711d4843dbd8e59710292c23b7a2d07bc3bcde43dee814d169973754baf68f1",
+        "bytes": 120791,
+        "sizes": [
+          16,
+          32,
+          48,
+          64,
+          128,
+          256
+        ]
+      },
+      "preview": "preview.gif"
+    },
+    {
+      "id": "patrick-star",
+      "name": "Patrick Star",
+      "author": "Siddharth Dushantha",
+      "addedBy": "Siddharth Dushantha",
+      "notes": "Fan art of a SpongeBob SquarePants character.",
+      "empty": {
+        "file": "patrick-star-empty.ico",
+        "sha256": "7a0ca4b3e015376ac42ef9276e2860e21cd213c8722d68a815e81430ca21c5b4",
+        "bytes": 6706,
+        "sizes": [
+          96
+        ]
+      },
+      "full": {
+        "file": "patrick-star-full.ico",
+        "sha256": "d8eeee404931be7cbb2cd7fbf89f0d946e6571678d1cd80aeacbe60dc5117990",
+        "bytes": 5868,
+        "sizes": [
+          96
+        ]
+      },
+      "preview": "preview.gif"
+    },
+    {
+      "id": "pop-cat",
+      "name": "Pop Cat",
+      "author": "u/DARKplayz_",
+      "addedBy": "Siddharth Dushantha",
+      "source": "https://reddit.com/r/pcmasterrace/comments/uvtdbx/cat_bin/",
+      "notes": "Based on the Reddit post that inspired this project.",
+      "empty": {
+        "file": "pop-cat-empty.ico",
+        "sha256": "af3cf0efb71541a7b0252c5b194ea8b895b3743ac9f280dd91a1d400b227fef6",
+        "bytes": 232211,
+        "sizes": [
+          16,
+          24,
+          32,
+          48,
+          64,
+          128,
+          256
+        ]
+      },
+      "full": {
+        "file": "pop-cat-full.ico",
+        "sha256": "50270ab625cb77468e37f000e55598a93306731ae0a48ec70852e81a88167327",
+        "bytes": 236286,
+        "sizes": [
+          16,
+          24,
+          32,
+          48,
+          64,
+          128,
+          256
+        ]
+      },
+      "preview": "preview.gif"
+    },
+    {
+      "id": "scooby-doo",
+      "name": "Scooby Doo",
+      "author": "MrJohnDowe",
+      "addedBy": "MrJohnDowe (branch patch-1)",
+      "notes": "Fan art of a Scooby-Doo character. preview.png is a static preview generated from the icons.",
+      "empty": {
+        "file": "scooby-doo-empty.ico",
+        "sha256": "f14d33458e1e96d68ffdd69e4943362cf3e0a233b0b5842ca4539996078176ca",
+        "bytes": 84590,
+        "sizes": [
+          16,
+          24,
+          32,
+          48,
+          256
+        ]
+      },
+      "full": {
+        "file": "scooby-doo-full.ico",
+        "sha256": "75273620aaa4a2246a2d0c4544cb171d553ba69175a7901655acf3070068dc8e",
+        "bytes": 109315,
+        "sizes": [
+          16,
+          24,
+          32,
+          48,
+          256
+        ]
+      },
+      "preview": "preview.png"
+    },
+    {
+      "id": "sword-kirby",
+      "name": "Sword Kirby",
+      "author": "crazypotato3610",
+      "addedBy": "Siddharth Dushantha",
+      "notes": "Fan art of a Nintendo character.",
+      "empty": {
+        "file": "sword-kirby-empty.ico",
+        "sha256": "9aa1e91a9319348456097243b7290be9ac4f73fc9e05f0ca9963d7a424e59478",
+        "bytes": 38078,
+        "sizes": [
+          96
+        ]
+      },
+      "full": {
+        "file": "sword-kirby-full.ico",
+        "sha256": "2443b2b5537250bfd93fc4ceca853c057a910ec0d531e3c3890b8eae67709a0f",
+        "bytes": 38078,
+        "sizes": [
+          96
+        ]
+      },
+      "preview": "preview.gif"
+    }
+  ]
+}
