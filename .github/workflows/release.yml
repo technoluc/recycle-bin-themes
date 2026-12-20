@@ -1,0 +1,39 @@
+name: Release (draft)
+
+# Creates a DRAFT GitHub release. Nothing is public until the draft is
+# reviewed and published by hand on GitHub.
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Existing tag to build, for example v4.0.0'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.tag || github.ref }}
+      - name: Run tests
+        shell: pwsh
+        run: powershell -NoProfile -STA -ExecutionPolicy Bypass -File tools/Invoke-Tests.ps1
+      - name: Build release files
+        shell: pwsh
+        run: ./tools/Build-Release.ps1 -Ref '${{ github.event.inputs.tag || github.ref_name }}'
+      - name: Create draft release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.inputs.tag || github.ref_name }}
+        run: |
+          $files = Get-ChildItem dist -File | ForEach-Object { $_.FullName }
+          $prerelease = if ($env:TAG -match '-') { '--prerelease' } else { $null }
+          gh release create $env:TAG @files --draft --title "Recycle Bin Themes $env:TAG" --notes-file CHANGELOG.md $prerelease
